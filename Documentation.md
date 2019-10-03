@@ -38,7 +38,10 @@ Here, I will explain different setting parameters of this plugin.
   - **Limit the length of topic title:** determine the length of topic title
   - **Show open topics only:** Select this option if you like to show open topics only
   - **Show status**
-  - **Show date**
+  - **Show date**                        
+                               
+![](https://github.com/mostafa272/CurrentUserItemsforbbpress/blob/master/topic_1.png)                             
+![](https://github.com/mostafa272/CurrentUserItemsforbbpress/blob/master/topic_2.png)
 
 ### bbpress replies for current user widget parameters:
 
@@ -48,4 +51,5 @@ Here, I will explain different setting parameters of this plugin.
   - **Limit description length:** Limit the length of reply description(number of displaying words)
   - **Number of replies:** How many replies are shown per request.
   - **Limit the length of topic title:** determine the length of topic title
-  - **Show date**
+  - **Show date**                              
+![](https://github.com/mostafa272/CurrentUserItemsforbbpress/blob/master/reply_widget.png)
