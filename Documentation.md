@@ -2,7 +2,8 @@ Welcome to Current User Items for bbpress documentation page.
 
 Here, I will explain different setting parameters of this plugin.                     
                                
-### Topics shortcode [cuibbp_topic] parameters:
+### Topics shortcode [cuibbp_topic] parameters:                     
+Place [cuibbp_topic] in Wordpress posts/pages (or other contents support shortcode)                    
 
   - **forum_id :** You can set a list of forum ids to show topics from specific forums. Separate each id with ,
   - **show_forum:** Assign 1 if you like to show the forum of topic.
@@ -16,7 +17,8 @@ Here, I will explain different setting parameters of this plugin.
 
   example: [cuibbp_topic forum_id="120,122,125" word_limit="30"  show_date="0" show_status="1"]
 
-### Replies shortcode [cuibbp_reply] parameters:
+### Replies shortcode [cuibbp_reply] parameters:                      
+Place [cuibbp_reply in Wordpress posts/pages (or other contents support shortcode)
 
   - **show_topic:** Assign 1 if you like to show the topic of reply.
   - **show_date:** Assign 1 if you like to display date of reply.
